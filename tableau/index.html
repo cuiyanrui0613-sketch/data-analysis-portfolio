@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>每日业务情况总览 · Tableau 仪表盘</title>
+  <style>
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: #f3f5f7;
+  color: #1f2937;
+  font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", Arial, sans-serif;
+  letter-spacing: 0;
+}
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: 64px;
+  padding: 0 28px;
+  background: #ffffff;
+  border-bottom: 1px solid #dfe5eb;
+}
+.brand { display: flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 700; }
+.brand-mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: #c2571c;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 40px 24px 56px; }
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 34px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+}
+.breadcrumb a { color: #c2571c; text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.breadcrumb .sep { color: #9ca3af; }
+.breadcrumb .cur { color: #1f2937; }
+.head { margin-bottom: 26px; }
+.head .eyebrow { color: #c2571c; font-size: 12px; font-weight: 700; margin: 0 0 10px; }
+h1 { margin: 0 0 10px; font-size: 30px; }
+.head p { margin: 0; color: #6b7280; font-size: 14px; line-height: 1.7; max-width: 680px; }
+.placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #fff;
+  border: 1px dashed #c2571c;
+  border-radius: 8px;
+  padding: 56px 24px;
+}
+.mark {
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  background: #c2571c;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.placeholder h2 { margin: 0 0 8px; font-size: 20px; }
+.placeholder p { margin: 0; color: #6b7280; font-size: 14px; line-height: 1.7; max-width: 460px; }
+.placeholder a {
+  margin-top: 24px;
+  display: inline-block;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  color: #c2571c;
+  border: 1px solid #c2571c;
+  border-radius: 6px;
+  padding: 9px 18px;
+}
+.placeholder a:hover { background: #fff7f2; }
+.dashboard {
+  background: #fff;
+  border: 1px solid #dfe5eb;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.dashboard figure {
+  margin: 0;
+}
+.dashboard img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+.dashboard figcaption {
+  margin-top: 14px;
+  color: #6b7280;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center;
+}
+@media (max-width: 760px) {
+  .topbar { padding: 0 16px; }
+  .wrap { padding: 24px 16px 36px; }
+}
+  </style>
+  <link rel="stylesheet" href="../assets/theme.css">
+</head>
+<body style="--accent: #c2571c; --soft: #c2571c18;">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">T</span>
+      <span>数据分析作品集</span>
+    </div>
+  </header>
+  <div class="wrap">
+    <nav class="breadcrumb">
+      <a href="../index.html">数据分析</a><span class="sep">/</span><span class="cur">Tableau</span>
+    </nav>
+    <div class="head">
+      <p class="eyebrow">DATA ANALYSIS PORTFOLIO · TABLEAU</p>
+      <h1>每日业务情况总览</h1>
+      <p>2019/10/28 至 2020/9/25 的业务经营仪表盘，覆盖经营情况、配送分布、新老客/平台/门店占比、投放与订单分布、每日营收与流量趋势。</p>
+    </div>
+    <div class="dashboard">
+      <figure>
+        <img src="dashboard.png" alt="每日业务情况总览 Tableau 仪表盘">
+        <figcaption>Tableau 仪表盘截图 · 2019/10/28 — 2020/9/25 · 含经营总览、配送分布、占比分析、投放与订单分布、营收/流量趋势</figcaption>
+      </figure>
+    </div>
+  </div>
+</body>
+</html>

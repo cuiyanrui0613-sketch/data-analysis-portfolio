@@ -1,0 +1,12 @@
+# 内部文件（不上传）
+.agents/
+.workbuddy/
+_verify.js
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 依赖
+node_modules/

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>电商数据分析作品集 · 可视化仪表盘</title>
+  <style>
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: #f3f5f7;
+  color: #1f2937;
+  font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", Arial, sans-serif;
+  letter-spacing: 0;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 56px 24px; }
+.head { margin-bottom: 34px; }
+.head .eyebrow { color: #0f766e; font-size: 12px; font-weight: 700; margin: 0 0 10px; }
+h1 { margin: 0 0 10px; font-size: 30px; }
+.head p { margin: 0; color: #6b7280; font-size: 14px; line-height: 1.7; max-width: 640px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: #fff;
+  border: 1px solid #dfe5eb;
+  border-radius: 8px;
+  padding: 22px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(15, 23, 42, 0.08); }
+.card .num { font-size: 12px; font-weight: 700; color: #fff; width: 34px; height: 34px; border-radius: 6px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+.card h2 { margin: 0 0 8px; font-size: 18px; }
+.card p { margin: 0; color: #6b7280; font-size: 13px; line-height: 1.7; min-height: 64px; }
+.card .go { margin-top: 14px; font-size: 13px; font-weight: 700; color: var(--card, #0f766e); }
+@media (max-width: 760px) { .cards { grid-template-columns: 1fr; } }
+
+  .breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 26px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+}
+.breadcrumb a { color: #0f766e; text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.breadcrumb .sep { color: #9ca3af; }
+.breadcrumb .cur { color: #1f2937; }
+  </style>
+  <link rel="stylesheet" href="../assets/theme.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">DA</span>
+      <span>数据分析作品集</span>
+    </div>
+  </header>
+  <div class="wrap">
+    <nav class="breadcrumb">
+      <a href="../index.html">数据分析</a><span class="sep">/</span><span class="cur">Python</span>
+    </nav>
+    <div class="head">
+      <p class="eyebrow">E-COMMERCE DATA ANALYSIS PORTFOLIO</p>
+      <h1>电商数据分析可视化仪表盘</h1>
+      <p>三个业务场景分别封装为独立可交互仪表盘：C 端零售、活动营销与 B 端批发 + RFM 客户价值模型。</p>
+    </div>
+    <div class="cards">
+      
+      <a class="card" href="part1_dashboard.html" style="--card: #0f766e">
+        <span class="num" style="background: #0f766e;">01</span>
+        <h2>Part 1 · 天猫订单数据分析</h2>
+        <p>基于 2.8 万条天猫订单，从订单转化、退款、区域和时间四个维度拆解 C 端零售经营表现。</p>
+        <div class="go">进入仪表盘 →</div>
+      </a>
+    
+
+      <a class="card" href="part2_dashboard.html" style="--card: #c2571c">
+        <span class="num" style="background: #c2571c;">02</span>
+        <h2>Part 2 · 双十一美妆数据分析</h2>
+        <p>聚焦双十一活动期间美妆品类销售，拆解每日销量、店铺排名、价格带与爆款商品表现。</p>
+        <div class="go">进入仪表盘 →</div>
+      </a>
+    
+
+      <a class="card" href="part3_dashboard.html" style="--card: #2f6fae">
+        <span class="num" style="background: #2f6fae;">03</span>
+        <h2>Part 3 · 日化批发与 RFM 分析</h2>
+        <p>面向 B 端批发业务，从月度趋势、区域需求、品类结构和 RFM 客户价值模型展开分析。</p>
+        <div class="go">进入仪表盘 →</div>
+      </a>
+    
+    </div>
+  </div>
+</body>
+</html>
